@@ -1,0 +1,52 @@
+[
+ {
+  "invoiceId": "INV-A-001",
+  "vendor": "Supplier GmbH",
+  "corrections": [
+    { "field": "serviceDate", "from": null, "to": "2024-01-01", "reason": "Leistungsdatum found in text" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-A-003",
+  "vendor": "Supplier GmbH",
+  "corrections": [
+    { "field": "poNumber", "from": null, "to": "PO-A-051", "reason": "Matching PO + item" },
+    { "field": "serviceDate", "from": null, "to": "2024-01-20", "reason": "Found in text" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-B-001",
+  "vendor": "Parts AG",
+  "corrections": [
+    { "field": "grossTotal", "from": 2400.0, "to": 2380.0, "reason": "VAT included" },
+    { "field": "taxTotal", "from": 400.0, "to": 380.0, "reason": "Recalculate" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-B-003",
+  "vendor": "Parts AG",
+  "corrections": [
+    { "field": "currency", "from": null, "to": "EUR", "reason": "Found in text" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-C-001",
+  "vendor": "Freight & Co",
+  "corrections": [
+    { "field": "discountTerms", "from": null, "to": "2% Skonto within 10 days", "reason": "Found in text" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-C-002",
+  "vendor": "Freight & Co",
+  "corrections": [
+    { "field": "lineItems[0].sku", "from": null, "to": "FREIGHT", "reason": "Shipping maps to FREIGHT" }
+  ],
+  "finalDecision": "approved"
+ }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "vendor": "Supplier GmbH",
+    "field": "serviceDate",
+    "learnedValue": "2024-01-01",
+    "confidence": 1,
+    "timesApplied": 12,
+    "lastUpdated": 1766913829287,
+    "type": "correction"
+  },
+  {
+    "vendor": "Supplier GmbH",
+    "field": "poNumber",
+    "learnedValue": "PO-A-051",
+    "confidence": 1,
+    "timesApplied": 6,
+    "lastUpdated": 1766913829287,
+    "type": "correction"
+  },
+  {
+    "vendor": "Parts AG",
+    "field": "grossTotal",
+    "learnedValue": 2380,
+    "confidence": 1,
+    "timesApplied": 6,
+    "lastUpdated": 1766913829290,
+    "type": "correction"
+  },
+  {
+    "vendor": "Parts AG",
+    "field": "taxTotal",
+    "learnedValue": 380,
+    "confidence": 1,
+    "timesApplied": 6,
+    "lastUpdated": 1766913829290,
+    "type": "correction"
+  },
+  {
+    "vendor": "Parts AG",
+    "field": "currency",
+    "learnedValue": "EUR",
+    "confidence": 1,
+    "timesApplied": 6,
+    "lastUpdated": 1766913829293,
+    "type": "correction"
+  },
+  {
+    "vendor": "Freight & Co",
+    "field": "discountTerms",
+    "learnedValue": "2% Skonto within 10 days",
+    "confidence": 1,
+    "timesApplied": 6,
+    "lastUpdated": 1766913829296,
+    "type": "correction"
+  },
+  {
+    "vendor": "Freight & Co",
+    "field": "lineItems[0].sku",
+    "learnedValue": "FREIGHT",
+    "confidence": 1,
+    "timesApplied": 6,
+    "lastUpdated": 1766913829298,
+    "type": "correction"
+  }
+]

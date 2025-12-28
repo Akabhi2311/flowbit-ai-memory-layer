@@ -1,0 +1,404 @@
+[
+  {
+    "invoiceId": "INV-A-001",
+    "vendor": "Supplier GmbH",
+    "normalizedInvoice": {
+      "invoiceNumber": "INV-2024-001",
+      "invoiceDate": "12.01.2024",
+      "serviceDate": "2024-01-01",
+      "currency": "EUR",
+      "poNumber": "PO-A-050",
+      "netTotal": 2500,
+      "taxRate": 0.19,
+      "taxTotal": 475,
+      "grossTotal": 2975,
+      "lineItems": [
+        {
+          "sku": "WIDGET-001",
+          "description": "Widget",
+          "qty": 100,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "serviceDate",
+        "value": "2024-01-01",
+        "reason": "Learned vendor service date pattern",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": false,
+    "confidenceScore": 0.71,
+    "duplicateSuspected": false,
+    "timestamp": "2025-12-28T09:23:49.281Z"
+  },
+  {
+    "invoiceId": "INV-A-002",
+    "vendor": "Supplier GmbH",
+    "normalizedInvoice": {
+      "invoiceNumber": "INV-2024-002",
+      "invoiceDate": "18.01.2024",
+      "serviceDate": "2024-01-01",
+      "currency": "EUR",
+      "poNumber": "PO-A-050",
+      "netTotal": 2375,
+      "taxRate": 0.19,
+      "taxTotal": 451.25,
+      "grossTotal": 2826.25,
+      "lineItems": [
+        {
+          "sku": "WIDGET-001",
+          "description": "Widget",
+          "qty": 95,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "serviceDate",
+        "value": "2024-01-01",
+        "reason": "Learned vendor service date pattern",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": false,
+    "confidenceScore": 0.69,
+    "duplicateSuspected": false,
+    "timestamp": "2025-12-28T09:23:49.284Z"
+  },
+  {
+    "invoiceId": "INV-A-003",
+    "vendor": "Supplier GmbH",
+    "normalizedInvoice": {
+      "invoiceNumber": "INV-2024-003",
+      "invoiceDate": "25.01.2024",
+      "serviceDate": "2024-01-01",
+      "currency": "EUR",
+      "poNumber": "PO-A-051",
+      "netTotal": 500,
+      "taxRate": 0.19,
+      "taxTotal": 95,
+      "grossTotal": 595,
+      "lineItems": [
+        {
+          "sku": "WIDGET-002",
+          "description": "Widget Pro",
+          "qty": 20,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "serviceDate",
+        "value": "2024-01-01",
+        "reason": "Learned vendor service date pattern",
+        "memoryConfidence": 1
+      },
+      {
+        "field": "poNumber",
+        "value": "PO-A-051",
+        "reason": "PO inference learned",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": false,
+    "confidenceScore": 0.62,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.286Z"
+  },
+  {
+    "invoiceId": "INV-A-004",
+    "vendor": "Supplier GmbH",
+    "normalizedInvoice": {
+      "invoiceNumber": "INV-2024-003",
+      "invoiceDate": "26.01.2024",
+      "serviceDate": "2024-01-01",
+      "currency": "EUR",
+      "poNumber": "PO-A-051",
+      "netTotal": 500,
+      "taxRate": 0.19,
+      "taxTotal": 95,
+      "grossTotal": 595,
+      "lineItems": [
+        {
+          "sku": "WIDGET-002",
+          "description": "Widget Pro",
+          "qty": 20,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "serviceDate",
+        "value": "2024-01-01",
+        "reason": "Learned vendor service date pattern",
+        "memoryConfidence": 1
+      },
+      {
+        "field": "poNumber",
+        "value": "PO-A-051",
+        "reason": "PO inference learned",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": true,
+    "confidenceScore": 0.59,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.288Z"
+  },
+  {
+    "invoiceId": "INV-B-001",
+    "vendor": "Parts AG",
+    "normalizedInvoice": {
+      "invoiceNumber": "PA-7781",
+      "invoiceDate": "05-02-2024",
+      "currency": "EUR",
+      "poNumber": "PO-B-110",
+      "netTotal": 2000,
+      "taxRate": 0.19,
+      "taxTotal": 400,
+      "grossTotal": 2380,
+      "lineItems": [
+        {
+          "sku": "BOLT-99",
+          "description": "Bolts",
+          "qty": 200,
+          "unitPrice": 10
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "grossTotal",
+        "value": 2380,
+        "reason": "VAT correction learned",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": false,
+    "confidenceScore": 0.69,
+    "duplicateSuspected": false,
+    "timestamp": "2025-12-28T09:23:49.289Z"
+  },
+  {
+    "invoiceId": "INV-B-002",
+    "vendor": "Parts AG",
+    "normalizedInvoice": {
+      "invoiceNumber": "PA-7799",
+      "invoiceDate": "20-02-2024",
+      "currency": "EUR",
+      "poNumber": "PO-B-110",
+      "netTotal": 1500,
+      "taxRate": 0.19,
+      "taxTotal": 285,
+      "grossTotal": 2380,
+      "lineItems": [
+        {
+          "sku": "BOLT-99",
+          "description": "Bolts",
+          "qty": 150,
+          "unitPrice": 10
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "grossTotal",
+        "value": 2380,
+        "reason": "VAT correction learned",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": false,
+    "confidenceScore": 0.67,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.291Z"
+  },
+  {
+    "invoiceId": "INV-B-003",
+    "vendor": "Parts AG",
+    "normalizedInvoice": {
+      "invoiceNumber": "PA-7810",
+      "invoiceDate": "03-03-2024",
+      "currency": "EUR",
+      "poNumber": "PO-B-111",
+      "netTotal": 1000,
+      "taxRate": 0.19,
+      "taxTotal": 190,
+      "grossTotal": 2380,
+      "lineItems": [
+        {
+          "sku": "NUT-10",
+          "description": "Nuts",
+          "qty": 500,
+          "unitPrice": 2
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "grossTotal",
+        "value": 2380,
+        "reason": "VAT correction learned",
+        "memoryConfidence": 1
+      },
+      {
+        "field": "currency",
+        "value": "EUR",
+        "reason": "Recovered currency from memory",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": true,
+    "confidenceScore": 0.59,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.292Z"
+  },
+  {
+    "invoiceId": "INV-B-004",
+    "vendor": "Parts AG",
+    "normalizedInvoice": {
+      "invoiceNumber": "PA-7810",
+      "invoiceDate": "04-03-2024",
+      "currency": "EUR",
+      "poNumber": "PO-B-111",
+      "netTotal": 1000,
+      "taxRate": 0.19,
+      "taxTotal": 190,
+      "grossTotal": 2380,
+      "lineItems": [
+        {
+          "sku": "NUT-10",
+          "description": "Nuts",
+          "qty": 500,
+          "unitPrice": 2
+        }
+      ]
+    },
+    "proposedCorrections": [
+      {
+        "field": "grossTotal",
+        "value": 2380,
+        "reason": "VAT correction learned",
+        "memoryConfidence": 1
+      }
+    ],
+    "requiresHumanReview": true,
+    "confidenceScore": 0.57,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.294Z"
+  },
+  {
+    "invoiceId": "INV-C-001",
+    "vendor": "Freight & Co",
+    "normalizedInvoice": {
+      "invoiceNumber": "FC-1001",
+      "invoiceDate": "01.03.2024",
+      "currency": "EUR",
+      "poNumber": "PO-C-900",
+      "netTotal": 1000,
+      "taxRate": 0.19,
+      "taxTotal": 190,
+      "grossTotal": 1190,
+      "lineItems": [
+        {
+          "sku": null,
+          "description": "Transport charges",
+          "qty": 1,
+          "unitPrice": 1000
+        }
+      ]
+    },
+    "proposedCorrections": [],
+    "requiresHumanReview": true,
+    "confidenceScore": 0.45,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.295Z"
+  },
+  {
+    "invoiceId": "INV-C-002",
+    "vendor": "Freight & Co",
+    "normalizedInvoice": {
+      "invoiceNumber": "FC-1002",
+      "invoiceDate": "10.03.2024",
+      "currency": "EUR",
+      "poNumber": "PO-C-900",
+      "netTotal": 1000,
+      "taxRate": 0.19,
+      "taxTotal": 190,
+      "grossTotal": 1190,
+      "lineItems": [
+        {
+          "sku": null,
+          "description": "Seefracht / Shipping",
+          "qty": 1,
+          "unitPrice": 1000
+        }
+      ]
+    },
+    "proposedCorrections": [],
+    "requiresHumanReview": true,
+    "confidenceScore": 0.42,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.297Z"
+  },
+  {
+    "invoiceId": "INV-C-003",
+    "vendor": "Freight & Co",
+    "normalizedInvoice": {
+      "invoiceNumber": "FC-1003",
+      "invoiceDate": "20.03.2024",
+      "currency": "EUR",
+      "poNumber": "PO-C-901",
+      "netTotal": 1020,
+      "taxRate": 0.19,
+      "taxTotal": 193.8,
+      "grossTotal": 1213.8,
+      "lineItems": [
+        {
+          "sku": null,
+          "description": "Transport charges",
+          "qty": 1,
+          "unitPrice": 1020
+        }
+      ]
+    },
+    "proposedCorrections": [],
+    "requiresHumanReview": true,
+    "confidenceScore": 0.44,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.299Z"
+  },
+  {
+    "invoiceId": "INV-C-004",
+    "vendor": "Freight & Co",
+    "normalizedInvoice": {
+      "invoiceNumber": "FC-1004",
+      "invoiceDate": "28.03.2024",
+      "currency": "EUR",
+      "poNumber": "PO-C-901",
+      "netTotal": 1020,
+      "taxRate": 0.19,
+      "taxTotal": 193.8,
+      "grossTotal": 1213.8,
+      "lineItems": [
+        {
+          "sku": null,
+          "description": "Transport charges",
+          "qty": 1,
+          "unitPrice": 1020
+        }
+      ]
+    },
+    "proposedCorrections": [],
+    "requiresHumanReview": true,
+    "confidenceScore": 0.36,
+    "duplicateSuspected": true,
+    "timestamp": "2025-12-28T09:23:49.300Z"
+  }
+]
